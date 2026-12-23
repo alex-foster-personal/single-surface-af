@@ -4,6 +4,8 @@ Scripts that switch a [Deskflow](https://github.com/deskflow/deskflow) shared ke
 
 Started Mon 8 Jun 2026 as a private tool. This public copy was cleaned up and published, with a fresh history, on Wed 23 Dec 2026.
 
+![On stand-ins for Deskflow and the Mac's own commands, one command starts a shared keyboard, the health check finds an old keyboard sharer left running, and off stops Deskflow even when it resists.](docs/demo.svg)
+
 Deskflow does the actual sharing. It is a separate GPL-2.0 program that you install yourself; none of it is included here.
 
 ## Requirements
