@@ -1,0 +1,21 @@
+# Settings for single-surface-af. Copy to ~/.config/single-surface-af/kvm.conf and edit.
+# One KEY=value per line. Comments go on their own lines.
+
+# deskflow = run it, off = run nothing. "kvmctl.sh on" and "off" change this line.
+BACKEND=off
+
+# server = this Mac's keyboard and mouse control the other screens.
+# client = another machine's keyboard and mouse control this Mac.
+ROLE=server
+
+# The name of this Mac's screen. A server must list it in deskflow-server.conf.
+SCREEN_NAME=example-mac
+
+# The port a server listens on.
+PORT=24800
+
+# Only for ROLE=client: the server to connect to, as host:port.
+SERVER=server.example.com:24800
+
+# Full path of the deskflow-core binary inside your Deskflow install.
+DESKFLOW_CORE=/Applications/Deskflow.app/Contents/MacOS/deskflow-core

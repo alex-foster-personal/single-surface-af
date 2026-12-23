@@ -1,0 +1,7 @@
+# Your own settings and keys belong in ~/.config/single-surface-af, not here.
+kvm.conf
+deskflow-server.conf
+*.pem
+*.log
+__pycache__/
+.DS_Store

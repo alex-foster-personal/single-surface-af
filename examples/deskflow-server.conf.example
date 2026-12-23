@@ -1,0 +1,30 @@
+# Screen layout, read by the server only. Copy to
+# ~/.config/single-surface-af/deskflow-server.conf and edit.
+# This example puts a PC to the right of the Mac and a second Mac to the left.
+# Every link needs its mirror: if A has "right = B", B needs "left = A".
+
+section: screens
+	example-mac:
+	example-pc:
+		# Swap these so the Mac's Command key acts as Ctrl on the PC.
+		super = ctrl
+		ctrl = super
+	example-laptop:
+end
+
+section: links
+	example-mac:
+		right = example-pc
+		left = example-laptop
+	example-pc:
+		left = example-mac
+	example-laptop:
+		right = example-mac
+end
+
+section: options
+	relativeMouseMoves = false
+	clipboardSharing = true
+	switchCorners = none
+	switchCornerSize = 0
+end
